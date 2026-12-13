@@ -1,3 +1,4 @@
+@E2E_Test
 Feature: SauceDemo shopping checkout
   As a customer
   I want to buy products from SauceDemo
