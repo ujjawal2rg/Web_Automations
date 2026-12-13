@@ -27,3 +27,8 @@ The test task generates the report at
 Alternatively, set the `CHROMEDRIVER_PATH` environment variable. The public
 SauceDemo test account used by the feature is `standard_user` /
 `secret_sauce`.
+
+The `login_failure_screenshots.feature` scenarios intentionally assert
+incorrect login error messages. They are expected to fail so you can inspect
+failure screenshots in the Serenity report; because of these examples, the
+full test command exits with a failure status.
